@@ -1,0 +1,7 @@
+Feature,Importance_Pct,Corr_with_GoodProduct
+Original Price,28.22,0.246
+Selling Price,23.7,0.237
+Storage_GB,21.87,0.29
+Memory_GB,12.05,0.017
+Discount_Pct,7.4,0.1
+Discount,6.77,0.116

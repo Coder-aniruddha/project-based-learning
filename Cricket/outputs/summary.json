@@ -1,0 +1,241 @@
+{
+  "bat_rows": 745,
+  "bowl_rows": 563,
+  "teams": 20,
+  "matches": 45,
+  "q1_top": {
+    "Player": "Sahibzada Farhan",
+    "Team": "Pakistan",
+    "Total_Runs": 383,
+    "Innings": 5,
+    "Total_Balls": 235,
+    "Fours": 37,
+    "Sixes": 18,
+    "Strike_Rate": 162.98
+  },
+  "q1_top3": [
+    {
+      "Player": "Sahibzada Farhan",
+      "Team": "Pakistan",
+      "Total_Runs": 383,
+      "Strike_Rate": 162.98
+    },
+    {
+      "Player": "Brian Bennett",
+      "Team": "Zimbabwe",
+      "Total_Runs": 277,
+      "Strike_Rate": 135.78
+    },
+    {
+      "Player": "Aiden Markram (c)",
+      "Team": "South Africa",
+      "Total_Runs": 236,
+      "Strike_Rate": 172.26
+    }
+  ],
+  "q2_top": {
+    "Player": "Mitchell Marsh",
+    "Team": "Australia",
+    "Total_Runs": 118,
+    "Total_Balls": 60,
+    "Fours": 15,
+    "Sixes": 6,
+    "Strike_Rate": 196.67
+  },
+  "q2_top3": [
+    {
+      "Player": "Mitchell Marsh",
+      "Team": "Australia",
+      "Total_Runs": 118,
+      "Total_Balls": 60,
+      "Strike_Rate": 196.67
+    },
+    {
+      "Player": "Fakhar Zaman",
+      "Team": "Pakistan",
+      "Total_Runs": 109,
+      "Total_Balls": 58,
+      "Strike_Rate": 187.93
+    },
+    {
+      "Player": "Sherfane Rutherford",
+      "Team": "West Indies",
+      "Total_Runs": 145,
+      "Total_Balls": 78,
+      "Strike_Rate": 185.9
+    }
+  ],
+  "q3_fours_top": {
+    "Player": "Sahibzada Farhan",
+    "Team": "Pakistan",
+    "Fours": 37
+  },
+  "q3_fours_2": {
+    "Player": "Brian Bennett",
+    "Team": "Zimbabwe",
+    "Fours": 31
+  },
+  "q3_sixes_top": {
+    "Player": "Sahibzada Farhan",
+    "Team": "Pakistan",
+    "Sixes": 18
+  },
+  "q3_sixes_2": {
+    "Player": "Shimron Hetmyer",
+    "Team": "West Indies",
+    "Sixes": 17
+  },
+  "q4_top": {
+    "Team": "South Africa",
+    "Matches_Played": 6,
+    "Wins": 6,
+    "Win_Pct": 100.0
+  },
+  "q4_top3": [
+    {
+      "Team": "South Africa",
+      "Matches_Played": 6,
+      "Wins": 6,
+      "Win_Pct": 100.0
+    },
+    {
+      "Team": "India",
+      "Matches_Played": 6,
+      "Wins": 5,
+      "Win_Pct": 83.3
+    },
+    {
+      "Team": "West Indies",
+      "Matches_Played": 6,
+      "Wins": 5,
+      "Win_Pct": 83.3
+    }
+  ],
+  "q5_top": {
+    "Date": "17.02.26",
+    "Player": "Yuvraj Samra",
+    "Team": "Canada",
+    "Vs": "New Zealand",
+    "R": 110,
+    "B": 65,
+    "SR": 169.23
+  },
+  "q5_total_matches": 45,
+  "q5_centuries": 5,
+  "q6": [
+    {
+      "Mode": "Batting First",
+      "Innings": 45,
+      "Avg_Score": 175.02,
+      "Median_Score": 175.0,
+      "Win_Rate_Pct": 51.11
+    },
+    {
+      "Mode": "Chasing",
+      "Innings": 45,
+      "Avg_Score": 151.78,
+      "Median_Score": 156.0,
+      "Win_Rate_Pct": 48.89
+    }
+  ],
+  "q7_top": {
+    "Bowler": "Shadley van Schalkwyk",
+    "Team": "USA",
+    "Total_Wickets": 11.0,
+    "Overs": 10.5,
+    "Runs_Conceded": 71.0,
+    "Avg_Econ": 6.64
+  },
+  "q7_top4": [
+    {
+      "Bowler": "Shadley van Schalkwyk",
+      "Team": "USA",
+      "Total_Wickets": 11.0,
+      "Avg_Econ": 6.64
+    },
+    {
+      "Bowler": "Varun Chakravarthy",
+      "Team": "India",
+      "Total_Wickets": 11.0,
+      "Avg_Econ": 6.72
+    },
+    {
+      "Bowler": "Lungi Ngidi",
+      "Team": "South Africa",
+      "Total_Wickets": 11.0,
+      "Avg_Econ": 6.8
+    },
+    {
+      "Bowler": "Marco Jansen",
+      "Team": "South Africa",
+      "Total_Wickets": 11.0,
+      "Avg_Econ": 8.43
+    }
+  ],
+  "q7_tightest_econ": {
+    "Bowler": "Corbin Bosch",
+    "Team": "South Africa",
+    "Total_Wickets": 9.0,
+    "Avg_Econ": 6.0
+  },
+  "q8_top": {
+    "Player": "Sahibzada Farhan",
+    "Team": "Pakistan",
+    "Total_Runs": 383,
+    "Innings": 5,
+    "Total_Balls": 235,
+    "Fours": 37,
+    "Sixes": 18,
+    "Strike_Rate": 162.98,
+    "Boundary_Runs": 256,
+    "Boundary_Pct": 66.8
+  },
+  "q8_sr_top10": 164.29,
+  "q8_sr_other": 137.23,
+  "q9_top3": [
+    {
+      "Player": "Sahibzada Farhan",
+      "Team": "Pakistan",
+      "Total_Runs": 383,
+      "Strike_Rate": 162.98,
+      "Performance_Score": 92.15
+    },
+    {
+      "Player": "Shimron Hetmyer",
+      "Team": "West Indies",
+      "Total_Runs": 221,
+      "Strike_Rate": 182.64,
+      "Performance_Score": 65.26
+    },
+    {
+      "Player": "Brian Bennett",
+      "Team": "Zimbabwe",
+      "Total_Runs": 277,
+      "Strike_Rate": 135.78,
+      "Performance_Score": 63.74
+    }
+  ],
+  "q10_top3": [
+    {
+      "Player": "Hardik Pandya",
+      "Team": "India",
+      "Runs": 160,
+      "Wickets": 5.0,
+      "Impact_Score": 75.1
+    },
+    {
+      "Player": "Jason Holder",
+      "Team": "West Indies",
+      "Runs": 104,
+      "Wickets": 8.0,
+      "Impact_Score": 72.5
+    },
+    {
+      "Player": "Rachin Ravindra",
+      "Team": "New Zealand",
+      "Runs": 115,
+      "Wickets": 9.0,
+      "Impact_Score": 72.09
+    }
+  ]
+}

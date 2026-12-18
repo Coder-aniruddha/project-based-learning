@@ -1,0 +1,11 @@
+restaurant,item,calories,total_fat,sat_fat,trans_fat,cholesterol,sodium,Health_Risk_Score
+Mcdonalds,20 piece Buttermilk Crispy Chicken Tenders,2430,141,24.0,2.0,475,6080,78.61
+Burger King,American Brewhouse King,1550,126,47.0,8.0,805,1820,78.21
+Sonic,Super Sonic Bacon Double Cheeseburger (w/mayo),1280,92,36.0,4.0,260,1630,53.66
+Mcdonalds,40 piece Chicken McNuggets,1770,107,18.0,0.5,295,3370,53.58
+Sonic,Super Sonic Double Cheeseburger W/ Mayo,1220,87,34.0,4.0,245,1520,51.02
+Burger King,Rodeo King,1250,82,31.0,3.5,230,2270,50.39
+Burger King,Farmhouse King,1220,80,28.0,3.0,335,2050,48.66
+Dairy Queen,Large Cheese Curds,1050,75,43.0,1.0,180,2210,48.54
+Mcdonalds,12 piece Buttermilk Crispy Chicken Tenders,1510,88,15.0,1.0,295,3770,48.52
+Sonic,Super Sonic Jalapeno Double Cheeseburger,1120,76,32.0,4.0,235,1690,47.87

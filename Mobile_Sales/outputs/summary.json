@@ -1,0 +1,132 @@
+{
+  "total_rows": 3114,
+  "brands": 17,
+  "avg_price": 26437,
+  "median_price": 15000,
+  "avg_rating": 4.241,
+  "good_product_count": 1783,
+  "good_product_pct": 57.3,
+  "q1_top": {
+    "Brands": "SAMSUNG",
+    "Total_Listings": 719,
+    "Unique_Models": 210,
+    "Market_Share_Pct": 23.09
+  },
+  "q2_top": {
+    "Brands": "Apple",
+    "Mobile": "Apple iPhone 13 Pro Max",
+    "Max_Selling_Price": 179900,
+    "Original_Price": 179900,
+    "Rating": 4.45
+  },
+  "q3_top": {
+    "Brands": "Apple",
+    "Avg_Selling_Price": 81985.56,
+    "Median_Price": 71500.0,
+    "Count": 387
+  },
+  "q3_bottom": {
+    "Brands": "GIONEE",
+    "Avg_Selling_Price": 7135.09,
+    "Median_Price": 6660.0,
+    "Count": 129
+  },
+  "q4_top": {
+    "Brands": "Motorola",
+    "Avg_Discount_INR": 4323.9,
+    "Avg_Discount_Pct": 12.75,
+    "Discounted_Models": 51
+  },
+  "q5_top": {
+    "Brands": "Apple",
+    "Avg_Rating": 4.519,
+    "Avg_Price": 81986.0,
+    "Listings": 387
+  },
+  "q5_top3": [
+    {
+      "Brands": "Apple",
+      "Avg_Rating": 4.519,
+      "Avg_Price": 81986.0,
+      "Listings": 387
+    },
+    {
+      "Brands": "Google Pixel",
+      "Avg_Rating": 4.507,
+      "Avg_Price": 61392.0,
+      "Listings": 29
+    },
+    {
+      "Brands": "IQOO",
+      "Avg_Rating": 4.4,
+      "Avg_Price": 37190.0,
+      "Listings": 5
+    }
+  ],
+  "q6_low": {
+    "Storage_GB": 8.0,
+    "Avg_Price": 8094.0,
+    "Median_Price": 6980.0,
+    "Model_Count": 139.0
+  },
+  "q6_high": {
+    "Storage_GB": 512.0,
+    "Avg_Price": 121471.0,
+    "Median_Price": 139900.0,
+    "Model_Count": 69.0
+  },
+  "q7_amt_top": {
+    "Brands": "Motorola",
+    "Mobile": "Motorola Razr",
+    "Original Price": 149999,
+    "Selling Price": 74999,
+    "Discount": 75000,
+    "Discount_Pct": 50.0
+  },
+  "q7_pct_top": {
+    "Brands": "GIONEE",
+    "Mobile": "GIONEE Pioneer P3",
+    "Original Price": 7996,
+    "Selling Price": 2350,
+    "Discount": 5646,
+    "Discount_Pct": 70.61
+  },
+  "q8_top": {
+    "Combo": "3GB / 128GB",
+    "Count": 16,
+    "Avg_Price": 45768.0,
+    "Avg_Rating": 4.556,
+    "Balance_Score": 80.93
+  },
+  "q9_top": {
+    "Brands": "realme",
+    "Mobile": "realme 9 5G",
+    "Memory_GB": 6.0,
+    "Storage_GB": 128,
+    "Selling Price": 17499,
+    "Discount_Pct": 16.67,
+    "Rating": 4.8,
+    "Value_Score": 81.52
+  },
+  "q10_acc": 81.7,
+  "q10_prec": 79.85,
+  "q10_rec": 91.04,
+  "q10_f1": 85.08,
+  "q10_top_features": [
+    {
+      "Feature": "Original Price",
+      "Importance_Pct": 28.22,
+      "Corr_with_GoodProduct": 0.246
+    },
+    {
+      "Feature": "Selling Price",
+      "Importance_Pct": 23.7,
+      "Corr_with_GoodProduct": 0.237
+    },
+    {
+      "Feature": "Storage_GB",
+      "Importance_Pct": 21.87,
+      "Corr_with_GoodProduct": 0.29
+    }
+  ]
+}

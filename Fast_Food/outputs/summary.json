@@ -1,0 +1,104 @@
+{
+  "total_items": 515,
+  "restaurants": 8,
+  "avg_calories": 530.9,
+  "avg_sodium": 1247,
+  "salad_count": 64,
+  "q1_top": {
+    "restaurant": "Taco Bell",
+    "Item_Count": 115,
+    "Share_Pct": 22.33
+  },
+  "q2_top": {
+    "restaurant": "Mcdonalds",
+    "item": "20 piece Buttermilk Crispy Chicken Tenders",
+    "calories": 2430,
+    "total_fat": 141,
+    "sodium": 6080,
+    "protein": 186.0
+  },
+  "q3_top": {
+    "restaurant": "Mcdonalds",
+    "Avg_Calories": 640.4,
+    "Median_Calories": 540.0,
+    "Max_Calories": 2430
+  },
+  "q3_low": {
+    "restaurant": "Chick Fil-A",
+    "Avg_Calories": 384.4,
+    "Median_Calories": 390.0,
+    "Max_Calories": 970
+  },
+  "q4_top": {
+    "restaurant": "Mcdonalds",
+    "Avg_Protein_g": 40.3,
+    "Max_Protein_g": 186.0
+  },
+  "q5_high": {
+    "restaurant": "Sonic",
+    "Avg_Total_Fat_g": 37.64,
+    "Avg_Sat_Fat_g": 11.42
+  },
+  "q5_low": {
+    "restaurant": "Chick Fil-A",
+    "Avg_Total_Fat_g": 16.15,
+    "Avg_Sat_Fat_g": 4.11
+  },
+  "q6_top": {
+    "restaurant": "Mcdonalds",
+    "item": "10 piece Sweet N' Spicy Honey BBQ Glazed Tenders",
+    "sugar": 87,
+    "calories": 1600,
+    "total_carb": 156
+  },
+  "q7": [
+    {
+      "Food_Type": "Other",
+      "Item_Count": 451,
+      "Avg_Calories": 554.06,
+      "Avg_Total_Fat": 27.45,
+      "Avg_Total_Carb": 48.74,
+      "Avg_Protein": 28.6
+    },
+    {
+      "Food_Type": "Salad",
+      "Item_Count": 64,
+      "Avg_Calories": 367.81,
+      "Avg_Total_Fat": 20.55,
+      "Avg_Total_Carb": 23.97,
+      "Avg_Protein": 22.91
+    }
+  ],
+  "q8_top": {
+    "restaurant": "Chick Fil-A",
+    "Avg_Calories": 384.4,
+    "Avg_Protein": 31.7,
+    "Protein_per_100kcal": 8.25,
+    "Efficiency_Score": 81.22
+  },
+  "q9_top": {
+    "restaurant": "Mcdonalds",
+    "item": "20 piece Buttermilk Crispy Chicken Tenders",
+    "calories": 2430,
+    "total_fat": 141,
+    "sat_fat": 24.0,
+    "trans_fat": 2.0,
+    "cholesterol": 475,
+    "sodium": 6080,
+    "Health_Risk_Score": 78.61
+  },
+  "q10_top": {
+    "restaurant": "Subway",
+    "Healthiness_Score": 66.3,
+    "Avg_Calories": 503.0,
+    "Avg_Fat": 18.5,
+    "Avg_Fiber": 6.6
+  },
+  "q10_bottom": {
+    "restaurant": "Sonic",
+    "Healthiness_Score": 21.4,
+    "Avg_Calories": 631.7,
+    "Avg_Fat": 37.6,
+    "Avg_Fiber": 2.7
+  }
+}
